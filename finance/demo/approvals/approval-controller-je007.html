@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JE Approval - Controller - JE-007 Professional Fees</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .email-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .email-header {
+            background: #1a73e8;
+            color: white;
+            padding: 20px;
+        }
+        .email-header h1 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .email-meta {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 13px;
+            color: #5f6368;
+        }
+        .email-meta .row {
+            display: flex;
+            margin-bottom: 5px;
+        }
+        .email-meta .label {
+            width: 60px;
+            font-weight: 600;
+            color: #202124;
+        }
+        .email-body {
+            padding: 25px;
+            line-height: 1.6;
+            color: #202124;
+        }
+        .approval-badge {
+            display: inline-block;
+            background: #34a853;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 13px;
+        }
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #202124;
+        }
+        .amount {
+            text-align: right;
+            font-family: 'Consolas', monospace;
+        }
+        .threshold-note {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 13px;
+        }
+        .detail-box {
+            background: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .signature {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+        .signature-name {
+            font-weight: 600;
+            color: #202124;
+        }
+        .signature-title {
+            color: #5f6368;
+            font-size: 13px;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            font-size: 11px;
+            color: #5f6368;
+            border-top: 1px solid #e0e0e0;
+        }
+        .highlight {
+            background: #fef7e0;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <h1>✓ Journal Entry Approval — Controller Review Required</h1>
+            Acme Manufacturing Corp — Finance Department
+        </div>
+        
+        <div class="email-meta">
+            <div class="row"><span class="label">From:</span> Michael Rodriguez &lt;michael.rodriguez@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">To:</span> Jennifer Walsh &lt;jennifer.walsh@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">Cc:</span> Sarah Chen &lt;sarah.chen@acmemfg.com&gt;; Accounting Team &lt;accounting@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">Date:</span> March 2, 2026 at 10:15 AM EST</div>
+            <div class="row"><span class="label">Subject:</span> RE: JE-007 Approval Request — Professional Fees Accrual ($95,000)</div>
+        </div>
+        
+        <div class="email-body">
+            <div class="approval-badge">✓ APPROVED</div>
+            
+            <p>Jennifer,</p>
+            
+            <p>I have reviewed and approved <strong>JE-007 - Professional Fees Accrual</strong> in the amount of <span class="highlight"><strong>$95,000</strong></span>.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>JE #</th>
+                        <th>Description</th>
+                        <th>Vendor</th>
+                        <th class="amount">Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>JE-007</td>
+                        <td>Professional Fees - ERP Implementation Phase 1</td>
+                        <td>McKinsey & Company</td>
+                        <td class="amount">$95,000.00</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="threshold-note">
+                <strong>Delegation of Authority — Controller Level:</strong><br>
+                This entry falls within the $50,000 - $250,000 threshold requiring Controller approval. Entry amount ($95,000) is within my approval authority.
+            </div>
+            
+            <div class="detail-box">
+                <strong>Supporting Documentation Reviewed:</strong>
+                <ul style="margin: 10px 0; padding-left: 20px;">
+                    <li><strong>Contract:</strong> Master Services Agreement dated January 10, 2026</li>
+                    <li><strong>Statement of Work:</strong> MC-SOW-2026-001 — ERP Implementation Phase 1</li>
+                    <li><strong>Invoice:</strong> MC-2026-0215 dated February 15, 2026</li>
+                    <li><strong>Board Approval:</strong> Minutes from January 15, 2026 meeting (ERP project approval)</li>
+                    <li><strong>Budget:</strong> 2026 Operating Budget — IT Projects line item</li>
+                </ul>
+            </div>
+            
+            <p><strong>Review Notes:</strong></p>
+            <ul>
+                <li>This is the first of six monthly invoices for the ERP Implementation project (total contract: $450,000)</li>
+                <li>Expense properly classified to Professional Fees (6300)</li>
+                <li>Project was approved by the Board in January 2026</li>
+                <li>Invoice amount matches SOW milestone deliverables for Discovery & Planning phase</li>
+                <li>Vendor is on approved vendor list; W-9 on file</li>
+            </ul>
+            
+            <p><strong>Accounting Treatment:</strong></p>
+            <ul>
+                <li>Debit: 6300 - Professional Fees ($95,000)</li>
+                <li>Credit: 2000 - Accounts Payable ($95,000)</li>
+                <li>No capitalization required — project is for process improvement, not software development</li>
+            </ul>
+            
+            <p>Please proceed with posting. I've copied Sarah for visibility given the project size.</p>
+            
+            <div class="signature">
+                <div style="font-family: 'Brush Script MT', cursive; font-size: 28px; color: #1a73e8; margin-bottom: 5px;">Michael Rodriguez</div>
+                <div class="signature-name">Michael Rodriguez, CPA</div>
+                <div class="signature-title">Controller</div>
+                <div class="signature-title">Acme Manufacturing Corp</div>
+                <div class="signature-title">michael.rodriguez@acmemfg.com | (555) 123-4568</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <strong>CONFIDENTIAL:</strong> This email and any attachments are for the exclusive and confidential use of the intended recipient. This approval is documented in the company's journal entry management system (Reference: APPR-2026-0302-MR-007). Controller-level approvals are subject to quarterly internal audit review.
+        </div>
+    </div>
+</body>
+</html>

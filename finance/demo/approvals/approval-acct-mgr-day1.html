@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JE Approval - Accounting Manager - JE-001 through JE-006</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .email-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .email-header {
+            background: #1a73e8;
+            color: white;
+            padding: 20px;
+        }
+        .email-header h1 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .email-meta {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 13px;
+            color: #5f6368;
+        }
+        .email-meta .row {
+            display: flex;
+            margin-bottom: 5px;
+        }
+        .email-meta .label {
+            width: 60px;
+            font-weight: 600;
+            color: #202124;
+        }
+        .email-body {
+            padding: 25px;
+            line-height: 1.6;
+            color: #202124;
+        }
+        .approval-badge {
+            display: inline-block;
+            background: #34a853;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 13px;
+        }
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #202124;
+        }
+        .amount {
+            text-align: right;
+            font-family: 'Consolas', monospace;
+        }
+        .threshold-note {
+            background: #e8f5e9;
+            border-left: 4px solid #34a853;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 13px;
+        }
+        .signature {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+        .signature img {
+            max-height: 50px;
+        }
+        .signature-name {
+            font-weight: 600;
+            color: #202124;
+        }
+        .signature-title {
+            color: #5f6368;
+            font-size: 13px;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            font-size: 11px;
+            color: #5f6368;
+            border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <h1>✓ Journal Entry Approval — February 2026 Close</h1>
+            Acme Manufacturing Corp — Accounting Department
+        </div>
+        
+        <div class="email-meta">
+            <div class="row"><span class="label">From:</span> Jennifer Walsh &lt;jennifer.walsh@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">To:</span> Accounting Team &lt;accounting@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">Cc:</span> Michael Rodriguez &lt;michael.rodriguez@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">Date:</span> March 1, 2026 at 4:32 PM EST</div>
+            <div class="row"><span class="label">Subject:</span> RE: JE Approval Request — Day 1 Entries (JE-001 through JE-006)</div>
+        </div>
+        
+        <div class="email-body">
+            <div class="approval-badge">✓ APPROVED</div>
+            
+            <p>Team,</p>
+            
+            <p>I have reviewed and approved the following Day 1 journal entries for the February 2026 month-end close. All entries are within my delegation of authority threshold (<$50,000 per entry).</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>JE #</th>
+                        <th>Description</th>
+                        <th class="amount">Amount</th>
+                        <th>Auto-Reverse</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>JE-001</td>
+                        <td>Payroll Accrual (3 days + benefits)</td>
+                        <td class="amount">$47,250.00</td>
+                        <td>Yes - 3/1</td>
+                    </tr>
+                    <tr>
+                        <td>JE-002</td>
+                        <td>AP Accrual - Goods Received Not Invoiced</td>
+                        <td class="amount">$38,500.00</td>
+                        <td>Yes - 3/1</td>
+                    </tr>
+                    <tr>
+                        <td>JE-003</td>
+                        <td>Freight Expense Accrual</td>
+                        <td class="amount">$8,500.00</td>
+                        <td>Yes - 3/1</td>
+                    </tr>
+                    <tr>
+                        <td>JE-004</td>
+                        <td>Depreciation - All Asset Classes</td>
+                        <td class="amount">$19,792.00</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td>JE-005</td>
+                        <td>Prepaid Amortization (Insurance, SW, Rent)</td>
+                        <td class="amount">$17,000.00</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td>JE-006</td>
+                        <td>Amortization - Patents</td>
+                        <td class="amount">$2,500.00</td>
+                        <td>No</td>
+                    </tr>
+                    <tr style="background: #f8f9fa; font-weight: 600;">
+                        <td colspan="2">Total Approved</td>
+                        <td class="amount">$133,542.00</td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="threshold-note">
+                <strong>Delegation of Authority:</strong> Per company policy, the Accounting Manager may approve standard recurring and non-recurring journal entries up to $50,000 per individual entry. All entries above are within this threshold.
+            </div>
+            
+            <p><strong>Review Notes:</strong></p>
+            <ul>
+                <li>JE-001: Payroll accrual calculation verified against payroll register. 3-day accrual is correct for Feb 26-28.</li>
+                <li>JE-002: GRNI accrual supported by receiving reports. PO details confirmed.</li>
+                <li>JE-003: Freight estimate consistent with prior months and carrier quotes.</li>
+                <li>JE-004: Depreciation agrees to fixed asset register. New server (COMP-005) included.</li>
+                <li>JE-005: Prepaid schedules reconcile to amortization amounts.</li>
+                <li>JE-006: Patent amortization consistent with prior months.</li>
+            </ul>
+            
+            <p>Please proceed with posting these entries to the GL. Confirm completion when done.</p>
+            
+            <div class="signature">
+                <div style="font-family: 'Brush Script MT', cursive; font-size: 28px; color: #1a73e8; margin-bottom: 5px;">Jennifer Walsh</div>
+                <div class="signature-name">Jennifer Walsh</div>
+                <div class="signature-title">Accounting Manager</div>
+                <div class="signature-title">Acme Manufacturing Corp</div>
+                <div class="signature-title">jennifer.walsh@acmemfg.com | (555) 123-4567</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <strong>CONFIDENTIAL:</strong> This email and any attachments are for the exclusive and confidential use of the intended recipient. If you are not the intended recipient, please do not read, distribute, or take action based on this message. This approval is documented in the company's journal entry management system (Reference: APPR-2026-0301-JW-001).
+        </div>
+    </div>
+</body>
+</html>

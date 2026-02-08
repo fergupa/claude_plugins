@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JE Approval - CFO - JE-013 Intercompany Allocation</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .email-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .email-header {
+            background: #7c4dff;
+            color: white;
+            padding: 20px;
+        }
+        .email-header h1 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .email-header .priority {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            display: inline-block;
+        }
+        .email-meta {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 13px;
+            color: #5f6368;
+        }
+        .email-meta .row {
+            display: flex;
+            margin-bottom: 5px;
+        }
+        .email-meta .label {
+            width: 60px;
+            font-weight: 600;
+            color: #202124;
+        }
+        .email-body {
+            padding: 25px;
+            line-height: 1.6;
+            color: #202124;
+        }
+        .approval-badge {
+            display: inline-block;
+            background: #34a853;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .amount-highlight {
+            font-size: 24px;
+            font-weight: 700;
+            color: #7c4dff;
+            margin: 15px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 13px;
+        }
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #202124;
+        }
+        .amount {
+            text-align: right;
+            font-family: 'Consolas', monospace;
+        }
+        .threshold-note {
+            background: #ede7f6;
+            border-left: 4px solid #7c4dff;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 13px;
+        }
+        .detail-box {
+            background: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .signature {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+        .signature-name {
+            font-weight: 600;
+            color: #202124;
+        }
+        .signature-title {
+            color: #5f6368;
+            font-size: 13px;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            font-size: 11px;
+            color: #5f6368;
+            border-top: 1px solid #e0e0e0;
+        }
+        .audit-trail {
+            background: #e8f5e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 4px;
+            padding: 10px 15px;
+            margin: 15px 0;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <h1>✓ Journal Entry Approval — CFO Authorization</h1>
+            <span class="priority">HIGH VALUE TRANSACTION</span>
+        </div>
+        
+        <div class="email-meta">
+            <div class="row"><span class="label">From:</span> Sarah Chen &lt;sarah.chen@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">To:</span> Michael Rodriguez &lt;michael.rodriguez@acmemfg.com&gt;</div>
+            <div class="row"><span class="label">Cc:</span> Jennifer Walsh &lt;jennifer.walsh@acmemfg.com&gt;; James Liu (Parent Co CFO) &lt;j.liu@acmeholdings.com&gt;</div>
+            <div class="row"><span class="label">Date:</span> March 3, 2026 at 2:47 PM EST</div>
+            <div class="row"><span class="label">Subject:</span> RE: JE-013 Approval Request — Intercompany Allocation ($285,000) — APPROVED</div>
+        </div>
+        
+        <div class="email-body">
+            <div class="approval-badge">✓ APPROVED BY CFO</div>
+            
+            <p>Michael,</p>
+            
+            <p>I have reviewed and approved the intercompany allocation entry for February 2026.</p>
+            
+            <div class="amount-highlight">
+                Entry Amount: $285,000.00
+            </div>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>JE #</th>
+                        <th>Description</th>
+                        <th class="amount">Amount</th>
+                        <th>Effective Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>JE-013</td>
+                        <td>Intercompany Allocation — Shared Services</td>
+                        <td class="amount">$285,000.00</td>
+                        <td>February 28, 2026</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="threshold-note">
+                <strong>Delegation of Authority — CFO Level:</strong><br>
+                This entry exceeds $250,000 and requires CFO approval per the company's Delegation of Authority Policy (Section 4.2.3). This approval is granted under my authority as Chief Financial Officer.
+            </div>
+            
+            <div class="detail-box">
+                <strong>Allocation Breakdown:</strong>
+                <table style="margin: 10px 0;">
+                    <tr>
+                        <td>Corporate Overhead Allocation</td>
+                        <td class="amount">$125,000</td>
+                        <td>Based on revenue percentage</td>
+                    </tr>
+                    <tr>
+                        <td>Shared IT Services</td>
+                        <td class="amount">$85,000</td>
+                        <td>Based on headcount</td>
+                    </tr>
+                    <tr>
+                        <td>Centralized Procurement</td>
+                        <td class="amount">$45,000</td>
+                        <td>Based on spend percentage</td>
+                    </tr>
+                    <tr>
+                        <td>Legal/Compliance Services</td>
+                        <td class="amount">$30,000</td>
+                        <td>Fixed monthly fee</td>
+                    </tr>
+                    <tr style="font-weight: 600; background: #f8f9fa;">
+                        <td>Total</td>
+                        <td class="amount">$285,000</td>
+                        <td></td>
+                    </tr>
+                </table>
+            </div>
+            
+            <p><strong>Review Completed:</strong></p>
+            <ul>
+                <li>✓ Allocation methodology consistent with Intercompany Services Agreement</li>
+                <li>✓ Allocation drivers (revenue %, headcount, spend) verified against source data</li>
+                <li>✓ Amount consistent with YTD run-rate and budget</li>
+                <li>✓ Transfer pricing documentation current and compliant</li>
+                <li>✓ Parent company counterparty entry confirmed with Holdings controller</li>
+            </ul>
+            
+            <p><strong>Accounting Treatment:</strong></p>
+            <ul>
+                <li>This entry allocates shared services costs from parent company</li>
+                <li>No elimination required at subsidiary level — handled in consolidation</li>
+                <li>Intercompany payable balance will clear upon monthly settlement</li>
+            </ul>
+            
+            <div class="audit-trail">
+                <strong>Audit Trail:</strong><br>
+                Request submitted: March 3, 2026 at 9:15 AM by Michael Rodriguez<br>
+                Controller pre-review: March 3, 2026 at 11:30 AM<br>
+                CFO approval: March 3, 2026 at 2:47 PM<br>
+                Approval reference: APPR-2026-0303-SC-013
+            </div>
+            
+            <p>Please proceed with posting. Copy James Liu for parent company records.</p>
+            
+            <div class="signature">
+                <div style="font-family: 'Brush Script MT', cursive; font-size: 32px; color: #7c4dff; margin-bottom: 5px;">Sarah Chen</div>
+                <div class="signature-name">Sarah Chen, CPA, MBA</div>
+                <div class="signature-title">Chief Financial Officer</div>
+                <div class="signature-title">Acme Manufacturing Corp</div>
+                <div class="signature-title">sarah.chen@acmemfg.com | (555) 123-4500</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <strong>CONFIDENTIAL — EXECUTIVE APPROVAL:</strong> This email documents CFO-level approval for a high-value transaction. This approval is recorded in the company's journal entry management system and will be included in the quarterly SOX 404 control testing package. Reference: APPR-2026-0303-SC-013. All CFO approvals are subject to Audit Committee review.
+        </div>
+    </div>
+</body>
+</html>

@@ -1,8 +1,8 @@
 {
-  "name": "finance",
+  "name": "finance-productivity",
+  "description": "Finance operations toolkit combining journal entry preparation with task tracking for month-end close and shared services workflows.",
   "version": "1.0.0",
-  "description": "Streamline finance and accounting workflows, from journal entries and reconciliation to financial statements and variance analysis. Speed up audit prep, month-end close, and keeping your books clean.",
   "author": {
-    "name": "Anthropic"
+    "name": "Paul"
   }
 }
